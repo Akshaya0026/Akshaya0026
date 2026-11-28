@@ -1,20 +1,27 @@
-# Hi there, I'm Akshaya 👋
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Akshaya0026&label=Profile%20Views&color=0e75b6&style=flat)
-![College](https://img.shields.io/badge/DSATM-CSE%20'27-blue?style=flat-square)
+<img src="neural-banner.svg" alt="Akshaya Arigela - ML, Full Stack, Cloud-Native Systems" width="100%"/>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Akshaya0026&label=Profile%20Views&color=0e75b6&style=flat-square)
 ![CGPA](https://img.shields.io/badge/CGPA-9.35-brightgreen?style=flat-square)
-![Location](https://img.shields.io/badge/Bengaluru-India-orange?style=flat-square)
+![Batch](https://img.shields.io/badge/CSE-2027-blue?style=flat-square)
 
-I'm a Computer Science student who enjoys turning ideas into working software, from fine-tuning NLP models to building systems that monitor and heal themselves.
+</div>
 
-## 🔭 What I'm up to
+## About
 
-- 🛡️ Researching **LLM security** (paper accepted at FESCIS 2026)
-- ☸️ Exploring **Kubernetes observability** and self-healing infrastructure
-- 🌱 Learning more about **scalable full-stack architecture**
-- 💬 Ask me about **NLP, MERN apps, or Kubernetes**
+Computer Science student at Dayananda Sagar Academy of Technology and Management, Bengaluru. I build machine learning models, cloud-native systems and secure full-stack applications, and I publish research on LLM security and IoT.
 
-## 🛠️ Tech Stack
+## Focus
+
+- LLM security and multi-layer threat detection (FESCIS 2026)
+- Kubernetes observability and self-healing infrastructure
+- NLP with Hugging Face Transformers
+- Scalable full-stack architecture
+
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -30,25 +37,26 @@ I'm a Computer Science student who enjoys turning ideas into working software, f
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🚀 Projects
+## Projects
 
-- **[Certify](https://github.com/Akshaya0026)**: digital wallet for professional certificates (MERN, JWT auth, expiry tracking)
-- **[FTSPF](https://github.com/Akshaya0026)**: FinBERT financial sentiment model, 92.76% accuracy on 86K+ records
-- **[K8s Auto-Healing](https://github.com/Akshaya0026)**: Random Forest pod failure predictor with Prometheus metrics
+| Project | Description | Stack |
+|---|---|---|
+| **[FTSPF](https://github.com/Akshaya0026)** | FinBERT financial sentiment classifier, 92.76% accuracy on 86K+ records | PyTorch, Transformers |
+| **[K8s Auto-Healing](https://github.com/Akshaya0026)** | Random Forest pod failure predictor with automatic pod replacement and Prometheus metrics | Kubernetes, Prometheus |
+| **[Certify](https://github.com/Akshaya0026)** | Digital wallet for professional certificates with JWT auth and expiry tracking | MERN |
 
-## 💼 Experience
+## Experience
 
-- **SDE Intern**, Bluestock Fintech (Nov-Dec 2025)
-- **Web Development Intern**, InAmigos Foundation (Jun-Jul 2026)
+- **Software Development Engineer Intern**, Bluestock Fintech (Nov 2025 - Dec 2025)
+- **Web Development Intern**, InAmigos Foundation (Jun 2026 - Jul 2026)
 
-## 📊 GitHub Stats
+## Publications
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Akshaya0026&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya0026&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- Smart Watch for Sudden Heart Attack Detection, IJRES, Dec 2025
+- A Literature Review of Encryption and Decryption Tool for Password Management, IJCA, Jun 2025
+- Multi-Layer AI Security Framework for Detecting Cyber Threats on LLMs, FESCIS 2026
 
-## 📫 Connect with me
+## Contact
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akshayaarigela0405@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaya-arigela-847708340/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
