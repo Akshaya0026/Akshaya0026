@@ -1,39 +1,54 @@
-<div align="center">
+# Hi there, I'm Akshaya 👋
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=200&text=Akshaya%20Arigela&fontSize=50&fontColor=00f5d4&animation=twinkling" width="100%"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Akshaya0026&label=Profile%20Views&color=0e75b6&style=flat)
+![College](https://img.shields.io/badge/DSATM-CSE%20'27-blue?style=flat-square)
+![CGPA](https://img.shields.io/badge/CGPA-9.35-brightgreen?style=flat-square)
+![Location](https://img.shields.io/badge/Bengaluru-India-orange?style=flat-square)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=ML+%7C+Full+Stack+%7C+Cloud-Native;Fine-tuning+models+%26+healing+clusters;CSE+'27+%7C+CGPA+9.35" alt="typing" />
+I'm a Computer Science student who enjoys turning ideas into working software, from fine-tuning NLP models to building systems that monitor and heal themselves.
 
-<br/>
+## 🔭 What I'm up to
 
-<a href="mailto:akshayaarigela0405@gmail.com"><img src="https://img.shields.io/badge/Email-0f2027?style=for-the-badge&logo=gmail&logoColor=00f5d4"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=00f5d4"/></a>
-<img src="https://komarev.com/ghpvc/?username=Akshaya0026&label=Views&color=00b4d8&style=for-the-badge"/>
+- 🛡️ Researching **LLM security** (paper accepted at FESCIS 2026)
+- ☸️ Exploring **Kubernetes observability** and self-healing infrastructure
+- 🌱 Learning more about **scalable full-stack architecture**
+- 💬 Ask me about **NLP, MERN apps, or Kubernetes**
 
-</div>
+## 🛠️ Tech Stack
 
-```python
-class Akshaya:
-    role     = "CSE Student @ DSATM, Bengaluru (2027)"
-    builds   = ["NLP models", "self-healing K8s", "MERN apps"]
-    research = "LLM security | IoT | cybersecurity"
-    stack    = ["Python", "React", "Node", "PyTorch", "Kubernetes", "Prometheus"]
-```
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### ⚡ Stack
-<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,mongodb,pytorch,docker,kubernetes,prometheus,git&theme=dark" />
+## 🚀 Projects
 
-### 🚀 Projects
-- 🧠 **FTSPF**: FinBERT sentiment model, **92.76%** accuracy on 86K+ records
-- ☸️ **K8s Auto-Healing**: predicts pod failures, replaces them, exposes Prometheus metrics
-- 🔐 **Certify**: MERN certificate wallet with JWT auth and expiry tracking
+- **[Certify](https://github.com/Akshaya0026)**: digital wallet for professional certificates (MERN, JWT auth, expiry tracking)
+- **[FTSPF](https://github.com/Akshaya0026)**: FinBERT financial sentiment model, 92.76% accuracy on 86K+ records
+- **[K8s Auto-Healing](https://github.com/Akshaya0026)**: Random Forest pod failure predictor with Prometheus metrics
 
-### 📄 Research
-3 publications, including an LLM security paper accepted at **FESCIS 2026**.
+## 💼 Experience
 
-<div align="center">
+- **SDE Intern**, Bluestock Fintech (Nov-Dec 2025)
+- **Web Development Intern**, InAmigos Foundation (Jun-Jul 2026)
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Akshaya0026&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="150" src="https://streak-stats.demolab.com/?user=Akshaya0026&theme=tokyonight&hide_border=true" />
+## 📊 GitHub Stats
 
-</div>
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Akshaya0026&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya0026&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+## 📫 Connect with me
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akshayaarigela0405@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaya-arigela-847708340/)
